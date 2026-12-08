@@ -13,5 +13,6 @@ Fores Media is an AI-native media and data company. Read by people. Called by ag
 | Repository | |
 |:--|:--|
 | [fundingdata-mcp](https://github.com/foresmedia/fundingdata-mcp) | Documentation and MCP Registry entry (`com.fundingdata/mcp`) for the FundingData MCP server. |
+| [funding-alerts](https://github.com/foresmedia/funding-alerts) | GitHub Actions template: new funding rounds from FundingData to Slack, Discord or a GitHub issue, once a day. |
 
 London · [foresmedia.com](https://foresmedia.com) · hello@foresmedia.com
